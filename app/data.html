@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; Sources — Brazil in Numbers</title>
+<meta name="description" content="Every source behind Brazil in Numbers: World Bank, IBGE, FAO, INPE, EPE and WTO/Secex, with years and methods.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Brazil <b>in Numbers</b><small>National Statistics Portal</small></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="regions.html">Regions &amp; Amazon</a>
+      <a href="data.html">Data &amp; Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Data &amp; Sources: <span>where every number comes from</span></h1>
+    <p class="lede">This site reports published official statistics. No figure is estimated by
+    the site itself; values are rounded from the sources below, and each page shows
+    the source and year next to the figure.</p>
+  </div>
+
+  <section>
+    <h2>Primary sources</h2>
+    <article class="card">
+      <ol id="sources-list"></ol>
+    </article>
+  </section>
+
+  <section>
+    <h2>Methods &amp; notes</h2>
+    <div class="grid-2">
+      <article class="card">
+        <h3>How figures are chosen</h3>
+        <p>We use the most recent published year for each indicator (mostly 2024).
+        Where sources disagree slightly — for example the World Bank's 2024 population
+        (212.0 million) vs the IBGE 2022 Census (203.1 million) — the difference is the
+        reference year and estimation method, and both are labelled.</p>
+        <p>Deforestation years run August–July, because INPE's PRODES programme measures
+        clearing over the dry season when satellite images are clearest.</p>
+      </article>
+      <article class="card">
+        <h3>Rounding &amp; currency</h3>
+        <p>Populations are rounded to the nearest 0.1 million; money is in current US
+        dollars as published. Percentages are shown to one decimal place. The real
+        (BRL) is Brazil's currency; dollar figures use the sources' own conversions.</p>
+        <p>State areas are IBGE territorial areas; densities are computed from Census
+        2022 populations divided by those areas.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>About this site</h2>
+    <article class="card">
+      <p><strong>Brazil in Numbers</strong> is an independent reader's guide to Brazil's
+      public statistics, built as a static website: no accounts, no tracking, no
+      network calls, no external fonts. It runs entirely from the files in this
+      folder — open <code>index.html</code> in any browser, or serve the folder with
+      any static web server.</p>
+      <p>It is not affiliated with IBGE, the Brazilian government, the World Bank, FAO,
+      INPE or EPE. Those institutions own their data; this site only presents it with
+      attribution. If a figure looks wrong, check the linked source first — it is
+      the authority.</p>
+      <p>Updated 26 November 2026. Built for the MakeFun "Best National Statistics Site"
+      bounty by @desember179.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brazil in Numbers — an independent statistics portal. Not affiliated with IBGE or the Brazilian government.</span>
+    <span>Figures: World Bank · IBGE · FAO · INPE · EPE · WTO/Secex</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

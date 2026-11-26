@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — Brazil in Numbers</title>
+<meta name="description" content="Brazil's population: 212 million in 2024, growth trend 2000–2024, and a sortable table of all 27 states from the IBGE 2022 Census.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Brazil <b>in Numbers</b><small>National Statistics Portal</small></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="regions.html">Regions &amp; Amazon</a>
+      <a href="data.html">Data &amp; Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Population: <span>212 million and still growing — slowly</span></h1>
+    <p class="lede">Brazil's population growth has fallen from over 2% a year in the 1960s to
+    0.4% in 2024. Life expectancy is 76.0 years and 87.9% of Brazilians live in cities.</p>
+  </div>
+
+  <div class="kpi-grid" id="kpi-grid" aria-label="Key population indicators"></div>
+
+  <section>
+    <h2>Population trend, 2000–2024</h2>
+    <p class="sub">Growth is slowing as fertility falls: 1.6 children per woman in 2023
+    (World Bank), below replacement level. The 2022 Census counted 203.1 million people.</p>
+    <article class="card">
+      <h3>Population (millions)</h3>
+      <div data-chart="population"></div>
+      <p class="src">Source: World Bank, World Development Indicators (UN World Population Prospects), 2000–2024.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>All 27 states — click a column header to sort</h2>
+    <p class="sub">Population from the IBGE Census 2022; area from IBGE. Use the region filter
+    or type a state name to narrow the table.</p>
+    <div class="table-tools">
+      <label for="region-filter">Region</label>
+      <select id="region-filter">
+        <option value="All">All regions</option>
+        <option>Southeast</option>
+        <option>Northeast</option>
+        <option>South</option>
+        <option>North</option>
+        <option>Central-West</option>
+      </select>
+      <label for="state-search">Search</label>
+      <input id="state-search" type="search" placeholder="e.g. Bahia" aria-label="Search states">
+      <span class="count" id="states-count"></span>
+    </div>
+    <div style="overflow-x:auto">
+    <table class="data" id="states-table">
+      <thead>
+        <tr>
+          <th data-sort="name">State</th>
+          <th data-sort="region">Region</th>
+          <th data-sort="capital">Capital</th>
+          <th data-sort="pop" data-numeric="1" class="num">Pop. (million)</th>
+          <th data-sort="area" data-numeric="1" class="num">Area (km²)</th>
+          <th data-sort="density" data-numeric="1" class="num">Density (/km²)</th>
+        </tr>
+      </thead>
+      <tbody id="states-body"></tbody>
+    </table>
+    </div>
+    <p class="src">Source: IBGE Census 2022 (population, rounded to 0.1 million) and IBGE territorial areas.</p>
+  </section>
+
+  <section>
+    <h2>Where Brazilians live</h2>
+    <div class="grid-2">
+      <article class="card">
+        <h3>Population share by region</h3>
+        <div data-chart="regions"></div>
+        <p class="src">Source: IBGE Census 2022.</p>
+      </article>
+      <article class="card">
+        <h3>Reading the table</h3>
+        <ul class="fact-list">
+          <li><span class="fact-value">44.4M — São Paulo</span><br>
+          <span class="fact-note">The most populous state; its capital city alone has 11.5 million people (IBGE, 2022).</span></li>
+          <li><span class="fact-value">489 /km² — Distrito Federal</span><br>
+          <span class="fact-note">The densest unit: Brasília and its surroundings on just 5,760 km².</span></li>
+          <li><span class="fact-value">3 /km² — Amazonas &amp; Roraima</span><br>
+          <span class="fact-note">The Amazon states are vast and sparsely settled: Amazonas covers 1.56 million km².</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brazil in Numbers — an independent statistics portal. Not affiliated with IBGE or the Brazilian government.</span>
+    <span>Figures: World Bank · IBGE · FAO · INPE · EPE · WTO/Secex</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

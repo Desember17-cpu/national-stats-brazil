@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brazil in Numbers — National Statistics Portal</title>
+<meta name="description" content="Brazil in Numbers: real, sourced statistics on Brazil's people, economy, regions, the Amazon and energy. Population 212 million, GDP $2.19 trillion (2024).">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Brazil <b>in Numbers</b><small>National Statistics Portal</small></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="regions.html">Regions &amp; Amazon</a>
+      <a href="data.html">Data &amp; Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Brazil, measured: <span>212 million people, one giant country</span></h1>
+    <p class="lede">From the Amazon rainforest to the soy fields of Mato Grosso, Brazil is the
+    world's 7th most populous country and its 10th largest economy. Every number on
+    this portal comes from a named public source — World Bank, IBGE, FAO, INPE and EPE.</p>
+    <p class="updated">Latest figures: 2024, unless a year is shown. Updated 26 November 2026.</p>
+  </div>
+
+  <div class="kpi-grid" id="kpi-grid" aria-label="Key indicators"></div>
+
+  <section>
+    <h2>Population keeps growing — slowly</h2>
+    <p class="sub">Brazil added about 37 million people since 2000, but growth has slowed to
+    0.4% a year. Fertility is now 1.6 children per woman (World Bank, 2023).</p>
+    <div class="grid-2">
+      <article class="card">
+        <h3>Population 2000–2024</h3>
+        <div data-chart="population"></div>
+        <p class="src">Source: World Bank, World Development Indicators (UN World Population Prospects). Millions of people.</p>
+      </article>
+      <article class="card">
+        <h3>GDP 2010–2024</h3>
+        <div data-chart="gdp"></div>
+        <p class="src">Source: World Bank, World Development Indicators. Current US$ trillions.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three stories in the numbers</h2>
+    <div class="grid-2">
+      <article class="card">
+        <h3>🌾 The farm that feeds the world</h3>
+        <p>Brazil is the world's largest producer of soybeans (144.5 million tonnes, 2024),
+        sugar cane (759.7 Mt) and coffee (3.39 Mt) — and the largest soybean exporter on Earth.
+        Total grain harvest: 299.6 million tonnes (IBGE, 2024).</p>
+        <p><a href="economy.html">See the economy in detail →</a></p>
+      </article>
+      <article class="card">
+        <h3>🌳 Amazon deforestation is falling fast</h3>
+        <p>Clearing in the Legal Amazon fell from 13,038 km² in 2021 to 5,796 km² in 2025 —
+        the lowest since 2014. The federal target is zero deforestation by 2030.</p>
+        <p><a href="regions.html">See regions &amp; the Amazon →</a></p>
+      </article>
+      <article class="card">
+        <h3>⚡ One of the cleanest grids on Earth</h3>
+        <p>Renewables supplied 88.2% of Brazil's electricity in 2024 — hydro 55.3%, wind 14.1%,
+        solar 9.3%. Wind and solar together have quadrupled their share since 2016.</p>
+        <p><a href="regions.html">See the energy mix →</a></p>
+      </article>
+      <article class="card">
+        <h3>🏙️ A country of big states</h3>
+        <p>São Paulo state alone has 44.4 million people — more than many countries.
+        The Southeast holds 41.8% of all Brazilians on just 10.9% of the land.</p>
+        <p><a href="population.html">Explore all 27 states →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to use this portal</h2>
+    <p>Every page shows its source and year next to each figure. The
+    <a href="data.html">Data &amp; Sources</a> page lists all six primary sources,
+    the methods behind them, and what this site is — an independent reader's
+    guide to Brazil's official statistics, not a government publication.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brazil in Numbers — an independent statistics portal. Not affiliated with IBGE or the Brazilian government.</span>
+    <span>Figures: World Bank · IBGE · FAO · INPE · EPE · WTO/Secex</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

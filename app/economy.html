@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — Brazil in Numbers</title>
+<meta name="description" content="Brazil's economy: GDP $2.19 trillion in 2024, growth 3.4%, top crops, exports of $337 billion and the countries that buy them.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Brazil <b>in Numbers</b><small>National Statistics Portal</small></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="regions.html">Regions &amp; Amazon</a>
+      <a href="data.html">Data &amp; Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Economy: <span>a $2.19 trillion farm, mine and factory</span></h1>
+    <p class="lede">Brazil is the 10th largest economy in the world. Services dominate at home,
+    but abroad it sells what the land gives: soybeans, iron ore, oil, sugar and coffee.</p>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Economy views">
+    <button data-tab="growth" class="active" aria-selected="true">Growth &amp; GDP</button>
+    <button data-tab="farm" aria-selected="false">Agriculture</button>
+    <button data-tab="trade" aria-selected="false">Exports &amp; Trade</button>
+  </div>
+
+  <div data-panel="growth">
+    <section>
+      <h2>GDP and growth</h2>
+      <p class="sub">GDP fell in the pandemic year 2020, then recovered for three straight years
+      above 3% — 3.0% in 2022, 3.2% in 2023 and 3.4% in 2024 (World Bank).</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>GDP, current US$ trillions</h3>
+          <div data-chart="gdp"></div>
+          <p class="src">Source: World Bank, World Development Indicators, 2010–2024.</p>
+        </article>
+        <article class="card">
+          <h3>Real GDP growth, % per year</h3>
+          <div data-chart="growth"></div>
+          <p class="src">Source: World Bank, World Development Indicators, 2020–2024.</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:16px">
+        <article class="card">
+          <h3>At a glance</h3>
+          <ul class="fact-list">
+            <li><span class="fact-value">$10,311</span><br><span class="fact-note">GDP per capita, 2024 (World Bank)</span></li>
+            <li><span class="fact-value">4.4%</span><br><span class="fact-note">Consumer-price inflation, 2024 (World Bank)</span></li>
+            <li><span class="fact-value">6.0%</span><br><span class="fact-note">Unemployment, 2025 (World Bank / ILO)</span></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Structure</h3>
+          <p>Services are about two-thirds of the economy; industry roughly a quarter;
+          agriculture under a tenth — yet farming drives the export story, with Mato Grosso
+          alone producing 28% of Brazil's grain (IBGE LSPA, 2024).</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <div data-panel="farm" hidden>
+    <section>
+      <h2>Agriculture — world #1 in four crops</h2>
+      <p class="sub">Click a column header to sort. Production and world rank from FAO FAOSTAT, 2024.</p>
+      <article class="card">
+        <div style="overflow-x:auto">
+        <table class="data" id="crops-table">
+          <thead>
+            <tr>
+              <th data-sort="name">Crop</th>
+              <th data-sort="prod" data-numeric="1" class="num">Production (million t)</th>
+              <th data-sort="rank" data-numeric="1" class="num">World rank</th>
+              <th data-sort="share" data-numeric="1" class="num">World share (%)</th>
+              <th data-sort="source">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Sugar cane</td><td data-prod="759.7" class="num">759.7</td><td data-rank="1" class="num">1</td><td data-share="39.2" class="num">39.2</td><td>FAO FAOSTAT 2024</td></tr>
+            <tr><td>Soybeans</td><td data-prod="144.5" class="num">144.5</td><td data-rank="1" class="num">1</td><td data-share="36.3" class="num">36.3</td><td>FAO FAOSTAT 2024</td></tr>
+            <tr><td>Maize (corn)</td><td data-prod="115.0" class="num">115.0</td><td data-rank="3" class="num">3</td><td data-share="9.4" class="num">9.4</td><td>FAO FAOSTAT 2024</td></tr>
+            <tr><td>Coffee (green)</td><td data-prod="3.39" class="num">3.39</td><td data-rank="1" class="num">1</td><td data-share="30.0" class="num">30.0</td><td>FAO FAOSTAT 2024</td></tr>
+            <tr><td>All grains (harvest)</td><td data-prod="299.6" class="num">299.6</td><td data-rank="" class="num">—</td><td data-share="" class="num">—</td><td>IBGE LSPA 2024</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="src">Brazil is the world's largest producer and exporter of soybeans (~40% of world output in the 2024/25 season, CONAB) and produces about a third of the world's coffee.</p>
+      </article>
+    </section>
+  </div>
+
+  <div data-panel="trade" hidden>
+    <section>
+      <h2>Exports &amp; trade, 2024</h2>
+      <p class="sub">Goods exports of US$ 337.0 billion against imports of US$ 278.0 billion —
+      a surplus of US$ 59 billion (WTO / Secex).</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Top export products</h3>
+          <div data-chart="exports"></div>
+          <p class="src">Source: UN Comtrade / WTO, 2024. Values in US$ billion.</p>
+        </article>
+        <article class="card">
+          <h3>Where exports go</h3>
+          <div data-chart="destinations"></div>
+          <p class="src">Source: UN Comtrade / WTO, 2024. China has been Brazil's largest trading partner since 2009.</p>
+        </article>
+      </div>
+      <article class="card" style="margin-top:16px">
+        <h3>Top exports by value (click to sort)</h3>
+        <div style="overflow-x:auto">
+        <table class="data" id="exports-table">
+          <thead>
+            <tr>
+              <th data-sort="product">Product</th>
+              <th data-sort="value" data-numeric="1" class="num">Value (US$ bn)</th>
+              <th data-sort="share" data-numeric="1" class="num">Share of exports (%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Crude petroleum</td><td data-value="44.8" class="num">44.8</td><td data-share="13.3" class="num">13.3</td></tr>
+            <tr><td>Soybeans</td><td data-value="42.9" class="num">42.9</td><td data-share="12.7" class="num">12.7</td></tr>
+            <tr><td>Iron ore</td><td data-value="29.9" class="num">29.9</td><td data-share="8.9" class="num">8.9</td></tr>
+            <tr><td>Raw sugar</td><td data-value="18.6" class="num">18.6</td><td data-share="5.5" class="num">5.5</td></tr>
+            <tr><td>Coffee</td><td data-value="12.0" class="num">12.0</td><td data-share="3.6" class="num">3.6</td></tr>
+            <tr><td>Beef (frozen)</td><td data-value="10.1" class="num">10.1</td><td data-share="3.0" class="num">3.0</td></tr>
+            <tr><td>Poultry meat</td><td data-value="9.1" class="num">9.1</td><td data-share="2.7" class="num">2.7</td></tr>
+            <tr><td>Maize (corn)</td><td data-value="8.2" class="num">8.2</td><td data-share="2.4" class="num">2.4</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brazil in Numbers — an independent statistics portal. Not affiliated with IBGE or the Brazilian government.</span>
+    <span>Figures: World Bank · IBGE · FAO · INPE · EPE · WTO/Secex</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
